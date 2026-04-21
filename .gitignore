@@ -1,0 +1,180 @@
+# 编译输出
+target/
+*.jar
+*.war
+*.ear
+*.class
+*.exe
+*.dll
+*.so
+*.dylib
+
+# IDE 配置
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+bin/
+
+# Maven / Gradle
+.mvn/
+.mvn/wrapper/maven-wrapper.jar
+build/
+.gradle/
+gradle/
+gradlew
+gradlew.bat
+!gradle/wrapper/gradle-wrapper.jar
+
+# 日志
+*.log
+logs/
+!**/src/main/**/*.log
+!**/src/test/**/*.log
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 操作系统文件
+*.bak
+*.tmp
+*.temp
+*.pid
+*.seed
+*.pid.lock
+
+# 测试覆盖率
+coverage/
+.nyc_output/
+*.lcov
+
+# 依赖目录
+node_modules/
+jspm_packages/
+
+# 缓存目录
+.cache/
+.parcel-cache/
+
+# 环境变量文件
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# 配置文件（根据项目需要调整）
+*.properties
+*.yml
+*.yaml
+!**/src/main/resources/**/*.properties
+!**/src/main/resources/**/*.yml
+!**/src/main/resources/**/*.yaml
+!**/src/test/resources/**/*.properties
+!**/src/test/resources/**/*.yml
+!**/src/test/resources/**/*.yaml
+
+# 数据库文件
+*.db
+*.sqlite
+*.sqlite3
+
+# 打包文件
+dist/
+out/
+release/
+
+# 本地开发文件
+*.local
+*.local.*
+
+# 临时文件
+*.orig
+*.rej
+
+# 你的原有配置
+/shelf/
+/workspace.xml
+/httpRequests/
+/dataSources/
+/dataSources.local.xml
+
+# IntelliJ IDEA 特定文件
+*.iws
+out/
+.idea_modules/
+atlassian-ide-plugin.xml
+
+# Eclipse 特定文件
+.metadata/
+*.pydevproject
+
+# NetBeans 特定文件
+nbproject/
+nbactions.xml
+nb-configuration.xml
+
+# Visual Studio Code 特定文件
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Windows 特定文件
+ehthumbs.db
+[Dd]esktop.ini
+
+# 文档文件（如果需要保留请注释掉）
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.ppt
+*.pptx
+
+# 图片文件（如果需要保留请注释掉）
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.ico
+
+# 压缩文件
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+
+# 项目特定忽略
+**/target/
+**/build/
+**/.gradle/
+**/.mvn/
+
+# 但保留必要的 wrapper 文件
+!**/.mvn/wrapper/maven-wrapper.jar
+!**/gradle/wrapper/gradle-wrapper.jar
+
+# 保留必要的配置文件
+!**/src/main/resources/**
+!**/src/test/resources/**
+
+# 忽略所有模块的 target 目录，但保留必要的结构
+**/redbook-*/target/
+**/redbook-*/*/target/
+
+# 忽略所有日志目录
+**/logs/

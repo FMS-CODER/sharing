@@ -1,0 +1,38 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>ming</groupId>
+        <artifactId>redbook</artifactId>
+        <version>1.0-SNAPSHOT</version>
+    </parent>
+
+    <packaging>pom</packaging>
+
+    <artifactId>redbook-framework</artifactId>
+    <name>redbook-framework</name>
+    <description>平台基础设施层：封装一些常用功能，供各个业务线拿来即用</description>
+    <url>http://maven.apache.org</url>
+
+
+    <modules>
+        <!-- 通用工具组件 -->
+        <module>redbook-common</module>
+        <module>redbook-spring-boot-starter-biz-operationlog</module>
+        <module>redbook-jackson</module>
+        <module>redbook-context</module>
+    </modules>
+
+    <properties>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+</project>
