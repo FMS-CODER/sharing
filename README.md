@@ -1,4 +1,4 @@
-# Redbook - 仿小红书微服务项目
+# Redbook - 类论坛微服务项目
 
 ## 项目简介
 
@@ -335,17 +335,3 @@ A: 使用Spring Boot DevTools，支持热部署和远程调试。
 ## 许可证
 
 本项目采用 MIT 许可证 - 查看 [LICENSE](LICENSE) 文件了解详情。
-
-## 联系方式
-
-- 项目维护者：Ming
-- 邮箱：[请添加邮箱]
-- 问题反馈：[GitHub Issues](https://github.com/FMS-CODER/sharing/issues)
-
-## 更新日志
-
-### v1.0.0 (2024-01-01)
-- 项目初始版本发布
-- 实现基础微服务架构
-- 完成认证、笔记、分布式ID等核心模块
-- 提供完整的API文档和部署指南
