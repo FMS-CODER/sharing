@@ -2,7 +2,7 @@
 
 ## 项目简介
 
-Redbook 是一个仿小红书的多模块微服务项目，采用 Spring Boot 3.x 和 Spring Cloud Alibaba 构建。项目实现了小红书的核心功能模块，包括用户认证、内容管理、分布式ID生成、键值存储等。
+Redbook采用 Spring Boot 3.x 和 Spring Cloud Alibaba 构建。项目实现了小红书的核心功能模块，包括用户认证、内容管理、分布式ID生成、键值存储等。
 
 ## 技术栈
 
